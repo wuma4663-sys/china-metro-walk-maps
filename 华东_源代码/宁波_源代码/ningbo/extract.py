@@ -1,4 +1,5 @@
 import hashlib
+import os
 
 from common import *
 import osmium
@@ -61,18 +62,19 @@ centers=[project_gcj(*map(float,s['sl'].split(','))) for line in data['l'] for s
 envelope=shapely.union_all(shapely.buffer(shapely.points(centers),1950,quad_segs=10))
 shapely.prepare(envelope)
 expected=(folder/'zhejiang.md5').read_text().split()[0]
-snapshot=(folder/'zhejiang-261129.osm.pbf').read_bytes()
-if hashlib.md5(snapshot).hexdigest()!=expected:
-    raise ValueError('The Zhejiang snapshot does not match the publisher checksum')
-# Python opens the file so reconstruction also works from a Chinese path on Windows.
-source=osmium.io.FileBuffer(snapshot,'pbf')
-with osmium.io.Reader(source) as reader:
+snapshot=folder/'zhejiang-261129.osm.pbf'
+with snapshot.open('rb') as handle:
+    if hashlib.file_digest(handle,'md5').hexdigest()!=expected:
+        raise ValueError('The Zhejiang snapshot does not match the publisher checksum')
+# libosmium can open the relative ASCII filename even inside a Chinese path on Windows.
+os.chdir(folder)
+with osmium.io.Reader(snapshot.name) as reader:
     stamp=reader.header().get('osmosis_replication_timestamp')
     print('Verified snapshot',stamp,reader.header().box(),flush=True)
 nodes,ways,poly,rel,boundaries,base={},[],defaultdict(list),[],{},defaultdict(list)
 factory=osmium.geom.WKBFactory()
 
-for item in osmium.FileProcessor(source).with_locations('flex_mem').with_areas():
+for item in osmium.FileProcessor(snapshot.name).with_locations('flex_mem').with_areas():
     t=item.tags
     if item.is_node():
         if not item.location.valid or not (
