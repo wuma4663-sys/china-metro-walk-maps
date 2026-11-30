@@ -1,0 +1,7 @@
+[
+  {"station":"五星","exit":"2","lon":119.91296,"lat":31.79510,"crs":"wgs84","source":"站口位置估算"},
+  {"station":"五星","exit":"3","lon":119.91320,"lat":31.79468,"crs":"wgs84","source":"站口位置估算"},
+  {"station":"勤业","exit":"1","lon":119.92446,"lat":31.78823,"crs":"wgs84","source":"站口位置估算"},
+  {"station":"勤业","exit":"2","lon":119.92347,"lat":31.78884,"crs":"wgs84","source":"站口位置估算"},
+  {"station":"勤业","exit":"3","lon":119.92404,"lat":31.78824,"crs":"wgs84","source":"站口位置估算"}
+]
