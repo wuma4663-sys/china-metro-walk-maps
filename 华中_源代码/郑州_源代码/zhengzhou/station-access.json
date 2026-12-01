@@ -1,0 +1,189 @@
+{
+  "closed_exits": {
+    "森林公园北": [
+      "C"
+    ],
+    "龙湖中环南": [
+      "A2"
+    ],
+    "安宁路": [
+      "B1"
+    ],
+    "河南建院": [
+      "D"
+    ],
+    "龙湖中环北": [
+      "A"
+    ],
+    "陇秀公园": [
+      "D1",
+      "D2",
+      "B"
+    ],
+    "金桢路": [
+      "C",
+      "D"
+    ],
+    "高铁公园": [
+      "A"
+    ],
+    "南流": [
+      "B"
+    ],
+    "龙子湖东": [
+      "A"
+    ],
+    "龙子湖西": [
+      "C",
+      "G"
+    ],
+    "莲湖": [
+      "A"
+    ],
+    "紫荆山": [
+      "B"
+    ],
+    "黄河迎宾馆": [
+      "C"
+    ],
+    "小营": [
+      "B",
+      "F",
+      "G"
+    ],
+    "关虎屯": [
+      "J",
+      "H"
+    ],
+    "郑州航空港站": [
+      "A"
+    ],
+    "医学院": [
+      "P"
+    ],
+    "黄河南路": [
+      "B1"
+    ],
+    "梁湖": [
+      "B"
+    ],
+    "经北五路": [
+      "D"
+    ],
+    "马寨": [
+      "D"
+    ],
+    "冯湾": [
+      "C"
+    ],
+    "嵩淮": [
+      "B2"
+    ],
+    "市民大道": [
+      "B"
+    ],
+    "市委党校": [
+      "D",
+      "F"
+    ],
+    "儿童医院·颐和医院": [
+      "F"
+    ],
+    "姚砦·聂庄": [
+      "H"
+    ]
+  },
+  "road_approaches": {
+    "南四环": {
+      "B": {
+        "radius": 135,
+        "ways": [
+          727928099
+        ]
+      },
+      "C": {
+        "radius": 155,
+        "ways": [
+          727928099
+        ]
+      }
+    },
+    "沙窝李": {
+      "A1": {
+        "radius": 210,
+        "ways": [
+          740889045
+        ]
+      },
+      "B1": {
+        "radius": 225,
+        "ways": [
+          740889045
+        ]
+      }
+    },
+    "双湖大道": {
+      "A": {
+        "radius": 75,
+        "ways": [
+          740889009
+        ]
+      },
+      "B2": {
+        "radius": 75,
+        "ways": [
+          741144993
+        ]
+      }
+    },
+    "孟庄": {
+      "A": {
+        "radius": 85,
+        "ways": [
+          741076746
+        ]
+      },
+      "B": {
+        "radius": 85,
+        "ways": [
+          741076746
+        ]
+      }
+    },
+    "南流": {
+      "C": {
+        "radius": 95,
+        "ways": [
+          738060271,
+          1086832042
+        ]
+      }
+    }
+  },
+  "sources": {
+    "closures": [
+      "https://www.zzmetro.com/article/4722",
+      "https://www.zzmetro.com/article/4745",
+      "https://www.zzmetro.com/article/4759",
+      "https://www.zzmetro.com/article/4794",
+      "https://www.zzmetro.com/article/4810",
+      "https://www.zzmetro.com/article/4822",
+      "https://www.zzmetro.com/article/4850",
+      "https://www.zzmetro.com/article/4855"
+    ],
+    "approaches": [
+      "https://public.xinzheng.gov.cn/D49Y/9115955.jhtml",
+      "https://www.zzmetro.com/lines/query/station/zid/10938",
+      "https://www.zzmetro.com/lines/query/station/zid/10939",
+      "https://www.zzmetro.com/lines/query/station/zid/10944",
+      "https://www.zzmetro.com/lines/query/station/zid/10954",
+      "https://www.zzmetro.com/lines/query/station/zid/10833"
+    ]
+  },
+  "exit_refs": {
+    "南流": {
+      "12584626915": "C",
+      "12584626916": "A"
+    }
+  }
+}
