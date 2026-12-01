@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+*.osm.pbf
+*.pkl
+/shaoxing/shaoxing-walk.svg
