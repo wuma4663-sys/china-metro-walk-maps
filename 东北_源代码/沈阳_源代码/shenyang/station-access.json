@@ -1,0 +1,146 @@
+{
+  "exit_refs": {},
+  "closed_exits": {},
+  "road_approaches": {
+    "双马": {
+      "A": {
+        "radius": 200,
+        "ways": [
+          242831088
+        ]
+      }
+    },
+    "前陵": {
+      "A": {
+        "radius": 120,
+        "ways": [
+          953962688
+        ]
+      },
+      "C": {
+        "radius": 110,
+        "ways": [
+          1447939164,
+          1447939187
+        ]
+      }
+    },
+    "三台子": {
+      "A": {
+        "radius": 125,
+        "ways": [
+          409013973
+        ]
+      },
+      "C": {
+        "radius": 126,
+        "ways": [
+          409013973
+        ]
+      },
+      "B": {
+        "radius": 115,
+        "ways": [
+          120004716
+        ]
+      }
+    },
+    "工业大学": {
+      "A": {
+        "radius": 140,
+        "ways": [
+          619889501
+        ]
+      },
+      "B": {
+        "radius": 95,
+        "ways": [
+          168665360
+        ]
+      }
+    },
+    "方家栏": {
+      "C": {
+        "radius": 75,
+        "ways": [
+          129140444
+        ]
+      },
+      "D": {
+        "radius": 110,
+        "ways": [
+          129140445
+        ]
+      }
+    },
+    "沈阳南站": {
+      "A": {
+        "radius": 110,
+        "ways": [
+          607013291
+        ]
+      },
+      "B": {
+        "radius": 80,
+        "ways": [
+          607445585
+        ]
+      }
+    },
+    "金阳大街": {
+      "A": {
+        "radius": 85,
+        "ways": [
+          159651597
+        ]
+      },
+      "B": {
+        "radius": 100,
+        "ways": [
+          1455825201
+        ]
+      }
+    },
+    "彩霞街": {
+      "A": {
+        "radius": 95,
+        "ways": [
+          904262612
+        ]
+      },
+      "B": {
+        "radius": 75,
+        "ways": [
+          904262612
+        ]
+      },
+      "D": {
+        "radius": 100,
+        "ways": [
+          175367192
+        ]
+      }
+    }
+  },
+  "sources": {
+    "双马": [
+      "https://jtj.shenyang.gov.cn/zwgk/fdzdgknr/hyzw/ggjt/202507/t20250707_4873363.html"
+    ],
+    "沈阳南站": [
+      "https://www.ditietong.cn/cities/shenyang/stations/shenyangnanzhan/guide"
+    ],
+    "工业大学": [
+      "https://zrzyj.shenyang.gov.cn/files/ueditor/GTZYJ/jsp/upload/file/20200309/1583737792113069070.pdf"
+    ],
+    "operating_stations": [
+      "https://jtj.shenyang.gov.cn/xyfw/dt/sydtgxskb/",
+      "https://www.symtc.com/"
+    ],
+    "entrance_points": [
+      "https://map.baidu.com/"
+    ],
+    "walkway_geometry": [
+      "https://www.openstreetmap.org/copyright"
+    ]
+  }
+}
