@@ -1,0 +1,726 @@
+{
+  "known_links": {
+    "东山路": [
+      {
+        "exit": 10772026076,
+        "way": 498913287,
+        "max_gap": 22,
+        "building_limit": 22
+      }
+    ],
+    "金石滩": [
+      {
+        "exit": 7890305178,
+        "way": 1304390496,
+        "max_gap": 71,
+        "building_limit": 3
+      }
+    ],
+    "大连北站": [
+      {
+        "exit": 8581395186,
+        "way": 936953292,
+        "max_gap": 9,
+        "building_limit": 5
+      }
+    ],
+    "华北路": [
+      {
+        "exit": 10755169482,
+        "way": 893202917,
+        "max_gap": 29,
+        "building_limit": 11
+      },
+      {
+        "exit": 10755169469,
+        "way": 893202921,
+        "max_gap": 28,
+        "building_limit": 19
+      }
+    ],
+    "华南广场": [
+      {
+        "exit": 10754606010,
+        "way": 217378765,
+        "max_gap": 32,
+        "building_limit": 3
+      },
+      {
+        "exit": 10754606007,
+        "way": 1165460872,
+        "max_gap": 17,
+        "building_limit": 4
+      }
+    ],
+    "千山路": [
+      {
+        "exit": 10754555895,
+        "way": 1230235390,
+        "max_gap": 18,
+        "building_limit": 3
+      },
+      {
+        "exit": 10754555891,
+        "way": 894101935,
+        "max_gap": 41,
+        "building_limit": 3
+      },
+      {
+        "exit": 10754555890,
+        "way": 188149059,
+        "max_gap": 32,
+        "building_limit": 6
+      }
+    ],
+    "春柳": [
+      {
+        "exit": 8582308790,
+        "way": 332350977,
+        "max_gap": 7,
+        "building_limit": 4
+      },
+      {
+        "exit": 8582308791,
+        "way": 892144004,
+        "max_gap": 10,
+        "building_limit": 3
+      }
+    ],
+    "会展中心": [
+      {
+        "exit": 8582307400,
+        "way": 1115629605,
+        "max_gap": 12,
+        "building_limit": 4
+      }
+    ],
+    "星海广场": [
+      {
+        "exit": 8582307396,
+        "way": 814398881,
+        "max_gap": 7,
+        "building_limit": 3
+      },
+      {
+        "exit": 10740462373,
+        "way": 891411200,
+        "max_gap": 24,
+        "building_limit": 3
+      }
+    ],
+    "黑石礁": [
+      {
+        "exit": 8582307392,
+        "way": 918075444,
+        "max_gap": 4,
+        "building_limit": 3
+      },
+      {
+        "exit": 8582307390,
+        "way": 1271180790,
+        "max_gap": 10,
+        "building_limit": 5
+      },
+      {
+        "exit": 10740462580,
+        "way": 33276032,
+        "max_gap": 28,
+        "building_limit": 4
+      }
+    ],
+    "海事大学": [
+      {
+        "exit": 8582307353,
+        "way": 977115874,
+        "max_gap": 10,
+        "building_limit": 4
+      },
+      {
+        "exit": 10743732968,
+        "way": 924714819,
+        "max_gap": 30,
+        "building_limit": 3
+      },
+      {
+        "exit": 8582307354,
+        "way": 1450787806,
+        "max_gap": 46,
+        "building_limit": 4
+      }
+    ],
+    "河口": [
+      {
+        "exit": 8582307338,
+        "way": 989299050,
+        "max_gap": 17,
+        "building_limit": 3
+      }
+    ],
+    "南关岭": [
+      {
+        "exit": 8681543265,
+        "way": 1230089922,
+        "max_gap": 13,
+        "building_limit": 3
+      },
+      {
+        "exit": 10773760435,
+        "way": 1011396991,
+        "max_gap": 39,
+        "building_limit": 3
+      },
+      {
+        "exit": 8681543267,
+        "way": 466073203,
+        "max_gap": 33,
+        "building_limit": 3
+      }
+    ],
+    "体育中心": [
+      {
+        "exit": 8681543262,
+        "way": 1230089923,
+        "max_gap": 18,
+        "building_limit": 3
+      },
+      {
+        "exit": 8681543263,
+        "way": 1230089922,
+        "max_gap": 18,
+        "building_limit": 3
+      }
+    ],
+    "卫生中心": [
+      {
+        "exit": 10773760375,
+        "way": 937489342,
+        "max_gap": 47,
+        "building_limit": 5
+      },
+      {
+        "exit": 8681543259,
+        "way": 921542479,
+        "max_gap": 73,
+        "building_limit": 3
+      }
+    ],
+    "后革": [
+      {
+        "exit": 8681543255,
+        "way": 232354235,
+        "max_gap": 19,
+        "building_limit": 3
+      }
+    ],
+    "革镇堡": [
+      {
+        "exit": 10773760196,
+        "way": 936954905,
+        "max_gap": 32,
+        "building_limit": 3
+      },
+      {
+        "exit": 8681543253,
+        "way": 466072971,
+        "max_gap": 33,
+        "building_limit": 3
+      },
+      {
+        "exit": 8681543254,
+        "way": 118789965,
+        "max_gap": 20,
+        "building_limit": 4
+      }
+    ],
+    "中革": [
+      {
+        "exit": 10773760039,
+        "way": 936953270,
+        "max_gap": 32,
+        "building_limit": 3
+      },
+      {
+        "exit": 8681543250,
+        "way": 118789965,
+        "max_gap": 20,
+        "building_limit": 3
+      }
+    ],
+    "前革": [
+      {
+        "exit": 8681543269,
+        "way": 1306540799,
+        "max_gap": 47,
+        "building_limit": 3
+      }
+    ],
+    "辛寨子": [
+      {
+        "exit": 10733102031,
+        "way": 377251308,
+        "max_gap": 21,
+        "building_limit": 3
+      },
+      {
+        "exit": 8645658237,
+        "way": 1116200976,
+        "max_gap": 13,
+        "building_limit": 4
+      },
+      {
+        "exit": 8645658238,
+        "way": 1193760189,
+        "max_gap": 22,
+        "building_limit": 3
+      }
+    ],
+    "机场": [
+      {
+        "exit": 10731123693,
+        "way": 855277786,
+        "max_gap": 16,
+        "building_limit": 3
+      },
+      {
+        "exit": 10731123699,
+        "way": 237584036,
+        "max_gap": 34,
+        "building_limit": 7
+      }
+    ],
+    "虹港路": [
+      {
+        "exit": 8681543275,
+        "way": 874493209,
+        "max_gap": 7,
+        "building_limit": 3
+      }
+    ],
+    "虹锦路": [
+      {
+        "exit": 10728836989,
+        "way": 1120178515,
+        "max_gap": 22,
+        "building_limit": 13
+      },
+      {
+        "exit": 10728836998,
+        "way": 923995756,
+        "max_gap": 43,
+        "building_limit": 3
+      },
+      {
+        "exit": 10740462513,
+        "way": 890903313,
+        "max_gap": 45,
+        "building_limit": 5
+      }
+    ],
+    "东港": [
+      {
+        "exit": 10722121596,
+        "way": 482649528,
+        "max_gap": 17,
+        "building_limit": 3
+      },
+      {
+        "exit": 10740462428,
+        "way": 482654275,
+        "max_gap": 34,
+        "building_limit": 3
+      },
+      {
+        "exit": 10722121599,
+        "way": 482649530,
+        "max_gap": 18,
+        "building_limit": 3
+      }
+    ],
+    "东海": [
+      {
+        "exit": 10722121529,
+        "way": 1164741554,
+        "max_gap": 14,
+        "building_limit": 5
+      },
+      {
+        "exit": 10740462422,
+        "way": 1164741552,
+        "max_gap": 35,
+        "building_limit": 3
+      },
+      {
+        "exit": 10722121557,
+        "way": 1164741562,
+        "max_gap": 17,
+        "building_limit": 3
+      }
+    ],
+    "海之韵": [
+      {
+        "exit": 10733102036,
+        "way": 1164729999,
+        "max_gap": 15,
+        "building_limit": 3
+      },
+      {
+        "exit": 10722121516,
+        "way": 1164730000,
+        "max_gap": 24,
+        "building_limit": 3
+      },
+      {
+        "exit": 10722121507,
+        "way": 1164730001,
+        "max_gap": 21,
+        "building_limit": 3
+      }
+    ],
+    "通世泰": [
+      {
+        "exit": 10772026026,
+        "way": 1030094151,
+        "max_gap": 1,
+        "building_limit": 3
+      }
+    ],
+    "保税区": [
+      {
+        "exit": 10757791686,
+        "way": 232156024,
+        "max_gap": 11,
+        "building_limit": 3
+      },
+      {
+        "exit": 10757791696,
+        "way": 176950728,
+        "max_gap": 19,
+        "building_limit": 5
+      }
+    ],
+    "后关": [
+      {
+        "exit": 12074583315,
+        "way": 1507436726,
+        "max_gap": 32,
+        "building_limit": 3
+      }
+    ],
+    "龙华路": [
+      {
+        "exit": 11778263260,
+        "way": 1226933391,
+        "max_gap": 21,
+        "building_limit": 5
+      },
+      {
+        "exit": 11778263259,
+        "way": 233062574,
+        "max_gap": 25,
+        "building_limit": 3
+      }
+    ],
+    "泉水东": [
+      {
+        "exit": 11778263256,
+        "way": 934542252,
+        "max_gap": 75,
+        "building_limit": 3
+      }
+    ],
+    "中华东路": [
+      {
+        "exit": 11778263252,
+        "way": 1450775651,
+        "max_gap": 28,
+        "building_limit": 3
+      },
+      {
+        "exit": 11778263253,
+        "way": 1450775650,
+        "max_gap": 55,
+        "building_limit": 4
+      },
+      {
+        "exit": 11778263251,
+        "way": 188150353,
+        "max_gap": 55,
+        "building_limit": 3
+      }
+    ],
+    "梭鱼湾": [
+      {
+        "exit": 11778319477,
+        "way": 1355986372,
+        "max_gap": 25,
+        "building_limit": 3
+      },
+      {
+        "exit": 11778319475,
+        "way": 1123159143,
+        "max_gap": 29,
+        "building_limit": 3
+      },
+      {
+        "exit": 12216382736,
+        "way": 314989379,
+        "max_gap": 52,
+        "building_limit": 3
+      }
+    ],
+    "梭鱼湾南": [
+      {
+        "exit": 11778319480,
+        "way": 1305031199,
+        "max_gap": 15,
+        "building_limit": 5
+      },
+      {
+        "exit": 11778319479,
+        "way": 1305031198,
+        "max_gap": 21,
+        "building_limit": 4
+      },
+      {
+        "exit": 11778319478,
+        "way": 1305032285,
+        "max_gap": 37,
+        "building_limit": 3
+      }
+    ],
+    "劳动公园": [
+      {
+        "exit": 12076312275,
+        "way": 233036659,
+        "max_gap": 7,
+        "building_limit": 3
+      },
+      {
+        "exit": 12076312276,
+        "way": 1030577214,
+        "max_gap": 15,
+        "building_limit": 5
+      }
+    ],
+    "石葵路": [
+      {
+        "exit": 12076312286,
+        "way": 1119509848,
+        "max_gap": 12,
+        "building_limit": 5
+      },
+      {
+        "exit": 12076312285,
+        "way": 233036659,
+        "max_gap": 14,
+        "building_limit": 3
+      },
+      {
+        "exit": 12076312284,
+        "way": 1030577214,
+        "max_gap": 18,
+        "building_limit": 3
+      }
+    ],
+    "青云街": [
+      {
+        "exit": 12076312296,
+        "way": 1165161290,
+        "max_gap": 20,
+        "building_limit": 3
+      },
+      {
+        "exit": 12076312295,
+        "way": 208639035,
+        "max_gap": 25,
+        "building_limit": 5
+      }
+    ],
+    "桃源": [
+      {
+        "exit": 12076312304,
+        "way": 232981455,
+        "max_gap": 16,
+        "building_limit": 3
+      },
+      {
+        "exit": 12076312305,
+        "way": 208639035,
+        "max_gap": 24,
+        "building_limit": 3
+      },
+      {
+        "exit": 12076312303,
+        "way": 499505097,
+        "max_gap": 33,
+        "building_limit": 20
+      }
+    ],
+    "秀月街": [
+      {
+        "exit": 12076312317,
+        "way": 934511201,
+        "max_gap": 11,
+        "building_limit": 3
+      },
+      {
+        "exit": 12076312318,
+        "way": 1120004960,
+        "max_gap": 23,
+        "building_limit": 5
+      },
+      {
+        "exit": 12076312316,
+        "way": 1567369222,
+        "max_gap": 9,
+        "building_limit": 3
+      }
+    ],
+    "虎滩公园": [
+      {
+        "exit": 12076312332,
+        "way": 934511222,
+        "max_gap": 15,
+        "building_limit": 3
+      }
+    ],
+    "虎滩新区": [
+      {
+        "exit": 12076312343,
+        "way": 934511276,
+        "max_gap": 17,
+        "building_limit": 3
+      },
+      {
+        "exit": 12076312342,
+        "way": 1233769139,
+        "max_gap": 14,
+        "building_limit": 3
+      }
+    ]
+  },
+  "station_areas": {
+    "蔡大岭": {
+      "ways": [
+        1155346446
+      ],
+      "max_gap": 31,
+      "building_limit": 12
+    },
+    "黄泥川": {
+      "ways": [
+        759338880
+      ],
+      "max_gap": 28,
+      "building_limit": 15,
+      "note": "站前道路仅与快照中的局部路网连通"
+    },
+    "龙王塘": {
+      "ways": [
+        1058260230,
+        1058260235
+      ],
+      "max_gap": 76,
+      "building_limit": 15
+    },
+    "塔河湾": {
+      "ways": [
+        1271677338
+      ],
+      "max_gap": 81,
+      "building_limit": 45
+    },
+    "旅顺": {
+      "ways": [
+        1307230461
+      ],
+      "max_gap": 32,
+      "building_limit": 17
+    },
+    "铁山": {
+      "ways": [
+        842927018
+      ],
+      "max_gap": 15,
+      "building_limit": 12
+    },
+    "旅顺新港": {
+      "ways": [
+        1536735422
+      ],
+      "max_gap": 30,
+      "building_limit": 14
+    },
+    "普兰店振兴街": {
+      "ways": [
+        1138691821
+      ],
+      "max_gap": 39,
+      "building_limit": 13
+    },
+    "普兰店开发区": {
+      "ways": [
+        205779409
+      ],
+      "max_gap": 99,
+      "building_limit": 17
+    },
+    "海湾高中": {
+      "ways": [
+        563990756
+      ],
+      "max_gap": 37,
+      "building_limit": 37
+    },
+    "大医三院": {
+      "ways": [
+        563990782
+      ],
+      "max_gap": 188,
+      "building_limit": 7
+    },
+    "石河北海": {
+      "ways": [
+        327987018
+      ],
+      "max_gap": 152,
+      "building_limit": 67
+    },
+    "普湾体育场": {
+      "ways": [
+        327986440
+      ],
+      "max_gap": 11,
+      "building_limit": 11
+    },
+    "三十里堡": {
+      "ways": [
+        217420165
+      ],
+      "max_gap": 120,
+      "building_limit": 68,
+      "station_rail": 1335273161,
+      "station_rail_limit": 51,
+      "allowance": 105,
+      "note": "地面站通过站内过轨地道连到国泰路一侧"
+    },
+    "二十里堡": {
+      "ways": [
+        336026124
+      ],
+      "max_gap": 66,
+      "building_limit": 11,
+      "station_rail": 933664986,
+      "station_rail_limit": 2,
+      "allowance": 85,
+      "note": "地面站通过站内过轨地道连到广富路一侧"
+    },
+    "十三里": {
+      "ways": [
+        217409335
+      ],
+      "max_gap": 154,
+      "building_limit": 65
+    }
+  }
+}
