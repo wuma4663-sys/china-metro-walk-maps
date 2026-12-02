@@ -1,0 +1,1134 @@
+{
+  "known_links": {
+    "瑞景新苑": [
+      {
+        "exit": 13333767466,
+        "way": 473225029,
+        "max_gap": 32,
+        "building_limit": 15
+      },
+      {
+        "exit": 13333767465,
+        "way": 473497501,
+        "max_gap": 70,
+        "building_limit": 15
+      }
+    ],
+    "西北角": [
+      {
+        "exit": 12035529262,
+        "way": 1352479192,
+        "max_gap": 51,
+        "building_limit": 3
+      }
+    ],
+    "华山里": [
+      {
+        "exit": 13325660299,
+        "way": 134210378,
+        "max_gap": 28,
+        "building_limit": 3
+      },
+      {
+        "exit": 13325684809,
+        "way": 1453033823,
+        "max_gap": 15,
+        "building_limit": 4
+      },
+      {
+        "exit": 13325660300,
+        "way": 1453033820,
+        "max_gap": 15,
+        "building_limit": 8
+      }
+    ],
+    "空港经济区": [
+      {
+        "exit": 13397305857,
+        "way": 523526184,
+        "max_gap": 9,
+        "building_limit": 3
+      },
+      {
+        "exit": 13397305856,
+        "way": 523526183,
+        "max_gap": 11,
+        "building_limit": 3
+      }
+    ],
+    "咸阳路": [
+      {
+        "exit": 8508321759,
+        "way": 855403273,
+        "max_gap": 19,
+        "building_limit": 5
+      },
+      {
+        "exit": 8508321777,
+        "way": 850676040,
+        "max_gap": 32,
+        "building_limit": 6
+      }
+    ],
+    "张兴庄": [
+      {
+        "exit": 13408640464,
+        "way": 472315796,
+        "max_gap": 65,
+        "building_limit": 13
+      }
+    ],
+    "绿创园": [
+      {
+        "exit": 13458343519,
+        "way": 545762890,
+        "max_gap": 84,
+        "building_limit": 29
+      }
+    ],
+    "中新生态城": [
+      {
+        "exit": 13460718268,
+        "way": 414086533,
+        "max_gap": 20,
+        "building_limit": 3
+      }
+    ],
+    "小街": [
+      {
+        "exit": 13366958386,
+        "way": 1420122054,
+        "max_gap": 28,
+        "building_limit": 6
+      },
+      {
+        "exit": 13366958391,
+        "way": 187504284,
+        "max_gap": 24,
+        "building_limit": 7
+      },
+      {
+        "exit": 13366958388,
+        "way": 1457411310,
+        "max_gap": 33,
+        "building_limit": 9
+      }
+    ],
+    "徐庄子": [
+      {
+        "exit": 13462507408,
+        "way": 944568436,
+        "max_gap": 35,
+        "building_limit": 3
+      }
+    ],
+    "北运河": [
+      {
+        "exit": 14071076345,
+        "way": 1011394355,
+        "max_gap": 13,
+        "building_limit": 3
+      },
+      {
+        "exit": 14071076338,
+        "way": 1419947178,
+        "max_gap": 25,
+        "building_limit": 3
+      }
+    ],
+    "宜宾道": [
+      {
+        "exit": 13328964742,
+        "way": 475234698,
+        "max_gap": 70,
+        "building_limit": 49
+      }
+    ],
+    "梅江会展中心南": [
+      {
+        "exit": 13461697632,
+        "way": 476130705,
+        "max_gap": 19,
+        "building_limit": 9
+      },
+      {
+        "exit": 13461697629,
+        "way": 471127422,
+        "max_gap": 27,
+        "building_limit": 9
+      }
+    ],
+    "南丰路": [
+      {
+        "exit": 14426616530,
+        "way": 915800685,
+        "max_gap": 34,
+        "building_limit": 33
+      },
+      {
+        "exit": 14426616525,
+        "way": 1422900132,
+        "max_gap": 37,
+        "building_limit": 17
+      },
+      {
+        "exit": 14426616524,
+        "way": 192574681,
+        "max_gap": 64,
+        "building_limit": 7
+      }
+    ],
+    "马场道": [
+      {
+        "exit": 14428812162,
+        "way": 862515058,
+        "max_gap": 35,
+        "building_limit": 10
+      },
+      {
+        "exit": 14428812156,
+        "way": 1557604843,
+        "max_gap": 38,
+        "building_limit": 6
+      }
+    ],
+    "钢管公司": [
+      {
+        "exit": 13327573596,
+        "way": 346507352,
+        "max_gap": 22,
+        "building_limit": 5
+      }
+    ],
+    "中山门": [
+      {
+        "exit": 13315826100,
+        "way": 134158229,
+        "max_gap": 8,
+        "building_limit": 3
+      },
+      {
+        "exit": 13315915421,
+        "way": 134158223,
+        "max_gap": 9,
+        "building_limit": 3
+      },
+      {
+        "exit": 13315915423,
+        "way": 1451899428,
+        "max_gap": 9,
+        "building_limit": 5
+      }
+    ],
+    "中心渔港": [
+      {
+        "exit": "A2",
+        "way": 1467239719,
+        "max_gap": 9,
+        "building_limit": 9,
+        "restricted_site": 1337341757
+      },
+      {
+        "exit": "B2",
+        "way": 1467239720,
+        "max_gap": 9,
+        "building_limit": 9,
+        "restricted_site": 1337341757
+      }
+    ]
+  },
+  "station_areas": {
+    "刘园": {
+      "ways": [
+        1165346461
+      ],
+      "max_gap": 16,
+      "building_limit": 12
+    },
+    "佳园里": {
+      "ways": [
+        895359076
+      ],
+      "max_gap": 41,
+      "building_limit": 26
+    },
+    "本溪路": {
+      "ways": [
+        863430881,
+        1420025157
+      ],
+      "max_gap": 49,
+      "building_limit": 48
+    },
+    "勤俭道": {
+      "ways": [
+        1423647168
+      ],
+      "max_gap": 13,
+      "building_limit": 3
+    },
+    "二纬路": {
+      "ways": [
+        682065768,
+        857962201
+      ],
+      "max_gap": 35,
+      "building_limit": 3
+    },
+    "复兴门": {
+      "ways": [
+        1416281222,
+        1416281230
+      ],
+      "max_gap": 29,
+      "building_limit": 3
+    },
+    "双林": {
+      "ways": [
+        101554578
+      ],
+      "max_gap": 36,
+      "building_limit": 18
+    },
+    "滨海国际机场": {
+      "ways": [
+        1460728481
+      ],
+      "max_gap": 5,
+      "building_limit": 3,
+      "allowance": 220
+    },
+    "屿东城": {
+      "ways": [
+        851961395,
+        476121171
+      ],
+      "max_gap": 40,
+      "building_limit": 3
+    },
+    "东南角": {
+      "ways": [
+        943413986
+      ],
+      "max_gap": 7,
+      "building_limit": 3
+    },
+    "广开四马路": {
+      "ways": [
+        317021324
+      ],
+      "max_gap": 8,
+      "building_limit": 3
+    },
+    "长虹公园": {
+      "ways": [
+        98629812
+      ],
+      "max_gap": 17,
+      "building_limit": 3
+    },
+    "曹庄": {
+      "ways": [
+        1465151116
+      ],
+      "max_gap": 5,
+      "building_limit": 3
+    },
+    "小淀": {
+      "ways": [
+        476991559
+      ],
+      "max_gap": 72,
+      "building_limit": 72
+    },
+    "丰产河": {
+      "ways": [
+        825094556
+      ],
+      "max_gap": 47,
+      "building_limit": 14
+    },
+    "华北集团": {
+      "ways": [
+        383227723
+      ],
+      "max_gap": 98,
+      "building_limit": 59
+    },
+    "天士力": {
+      "ways": [
+        1416055657
+      ],
+      "max_gap": 4,
+      "building_limit": 3
+    },
+    "宜兴埠": {
+      "ways": [
+        1425498181
+      ],
+      "max_gap": 4,
+      "building_limit": 3
+    },
+    "铁东路": {
+      "ways": [
+        187254348
+      ],
+      "max_gap": 2,
+      "building_limit": 3
+    },
+    "北站": {
+      "ways": [
+        1162313647
+      ],
+      "max_gap": 16,
+      "building_limit": 3
+    },
+    "中山路": {
+      "ways": [
+        476130630
+      ],
+      "max_gap": 6,
+      "building_limit": 3
+    },
+    "津湾广场": {
+      "ways": [
+        468619726
+      ],
+      "max_gap": 6,
+      "building_limit": 3
+    },
+    "天塔": {
+      "ways": [
+        858836544
+      ],
+      "max_gap": 3,
+      "building_limit": 3
+    },
+    "红旗南路": {
+      "ways": [
+        1455368736
+      ],
+      "max_gap": 16,
+      "building_limit": 3
+    },
+    "王顶堤": {
+      "ways": [
+        853219380
+      ],
+      "max_gap": 8,
+      "building_limit": 3
+    },
+    "华苑": {
+      "ways": [
+        1454499918
+      ],
+      "max_gap": 5,
+      "building_limit": 3
+    },
+    "大学城": {
+      "ways": [
+        1436642437
+      ],
+      "max_gap": 29,
+      "building_limit": 16
+    },
+    "高新区": {
+      "ways": [
+        884086452
+      ],
+      "max_gap": 88,
+      "building_limit": 15
+    },
+    "学府工业区": {
+      "ways": [
+        1422018066
+      ],
+      "max_gap": 75,
+      "building_limit": 36
+    },
+    "杨伍庄": {
+      "ways": [
+        670047838,
+        957433215
+      ],
+      "max_gap": 145,
+      "building_limit": 21
+    },
+    "金街": {
+      "ways": [
+        850313149
+      ],
+      "max_gap": 9,
+      "building_limit": 3
+    },
+    "徐州道": {
+      "ways": [
+        858187009
+      ],
+      "max_gap": 7,
+      "building_limit": 3
+    },
+    "万东路": {
+      "ways": [
+        462726685,
+        472035156
+      ],
+      "max_gap": 54,
+      "building_limit": 3
+    },
+    "沙柳南路": {
+      "ways": [
+        134028250
+      ],
+      "max_gap": 21,
+      "building_limit": 3
+    },
+    "跃进北路": {
+      "ways": [
+        858191929,
+        858188460
+      ],
+      "max_gap": 49,
+      "building_limit": 3
+    },
+    "航双路": {
+      "ways": [
+        470667694
+      ],
+      "max_gap": 34,
+      "building_limit": 3
+    },
+    "新兴村": {
+      "ways": [
+        1276308487
+      ],
+      "max_gap": 13,
+      "building_limit": 3
+    },
+    "柴楼": {
+      "ways": [
+        187504284,
+        475559956
+      ],
+      "max_gap": 48,
+      "building_limit": 3
+    },
+    "双街": {
+      "ways": [
+        475596067
+      ],
+      "max_gap": 12,
+      "building_limit": 3
+    },
+    "西赵庄": {
+      "ways": [
+        187504284,
+        902683253
+      ],
+      "max_gap": 29,
+      "building_limit": 3
+    },
+    "延吉道": {
+      "ways": [
+        186950049,
+        469640041
+      ],
+      "max_gap": 35,
+      "building_limit": 3
+    },
+    "北仓": {
+      "ways": [
+        1457579853,
+        186950030
+      ],
+      "max_gap": 39,
+      "building_limit": 3
+    },
+    "果园南道": {
+      "ways": [
+        186950080
+      ],
+      "max_gap": 17,
+      "building_limit": 3
+    },
+    "南仓": {
+      "ways": [
+        863277738,
+        186828598
+      ],
+      "max_gap": 65,
+      "building_limit": 3
+    },
+    "天穆": {
+      "ways": [
+        469954256,
+        186828491
+      ],
+      "max_gap": 31,
+      "building_limit": 3
+    },
+    "柳滩": {
+      "ways": [
+        469954255
+      ],
+      "max_gap": 23,
+      "building_limit": 3
+    },
+    "白庙": {
+      "ways": [
+        186950125
+      ],
+      "max_gap": 40,
+      "building_limit": 3
+    },
+    "西沽公园": {
+      "ways": [
+        471055206
+      ],
+      "max_gap": 18,
+      "building_limit": 3
+    },
+    "同城商务区西于庄": {
+      "ways": [
+        379040209
+      ],
+      "max_gap": 74,
+      "building_limit": 3
+    },
+    "京华东道": {
+      "ways": [
+        1357851545,
+        1075950948
+      ],
+      "max_gap": 58,
+      "building_limit": 3
+    },
+    "李七庄南": {
+      "ways": [
+        1015850480
+      ],
+      "max_gap": 20,
+      "building_limit": 17
+    },
+    "凌宾路": {
+      "ways": [
+        1492048532
+      ],
+      "max_gap": 22,
+      "building_limit": 3
+    },
+    "体育中心": {
+      "ways": [
+        92244883
+      ],
+      "max_gap": 90,
+      "building_limit": 3
+    },
+    "直沽": {
+      "ways": [
+        134157686
+      ],
+      "max_gap": 8,
+      "building_limit": 3
+    },
+    "津塘路": {
+      "ways": [
+        96597064,
+        1293101398
+      ],
+      "max_gap": 33,
+      "building_limit": 3
+    },
+    "月牙河": {
+      "ways": [
+        866278214
+      ],
+      "max_gap": 10,
+      "building_limit": 3
+    },
+    "建昌道": {
+      "ways": [
+        1462655030
+      ],
+      "max_gap": 3,
+      "building_limit": 3
+    },
+    "思源路": {
+      "ways": [
+        98348179
+      ],
+      "max_gap": 62,
+      "building_limit": 3
+    },
+    "志成路": {
+      "ways": [
+        187254357
+      ],
+      "max_gap": 58,
+      "building_limit": 3
+    },
+    "宜兴埠北": {
+      "ways": [
+        825094564,
+        859210301
+      ],
+      "max_gap": 32,
+      "building_limit": 3
+    },
+    "辽河北道": {
+      "ways": [
+        859210301
+      ],
+      "max_gap": 8,
+      "building_limit": 3
+    },
+    "职业大学": {
+      "ways": [
+        901112981
+      ],
+      "max_gap": 7,
+      "building_limit": 3
+    },
+    "北辰道": {
+      "ways": [
+        741306945
+      ],
+      "max_gap": 6,
+      "building_limit": 3
+    },
+    "丹河北道": {
+      "ways": [
+        895182347
+      ],
+      "max_gap": 6,
+      "building_limit": 3
+    },
+    "北辰科技园北": {
+      "ways": [
+        901109713
+      ],
+      "max_gap": 46,
+      "building_limit": 3
+    },
+    "南何庄": {
+      "ways": [
+        345823353
+      ],
+      "max_gap": 134,
+      "building_limit": 3
+    },
+    "大毕庄": {
+      "ways": [
+        552657833
+      ],
+      "max_gap": 172,
+      "building_limit": 3
+    },
+    "民权门": {
+      "ways": [
+        1301667256
+      ],
+      "max_gap": 60,
+      "building_limit": 39
+    },
+    "新开河": {
+      "ways": [
+        826327388
+      ],
+      "max_gap": 57,
+      "building_limit": 37
+    },
+    "外院附中": {
+      "ways": [
+        1357769063
+      ],
+      "max_gap": 106,
+      "building_limit": 3
+    },
+    "天泰路": {
+      "ways": [
+        670892076,
+        670892074
+      ],
+      "max_gap": 127,
+      "building_limit": 3
+    },
+    "复兴路": {
+      "ways": [
+        186950304
+      ],
+      "max_gap": 8,
+      "building_limit": 3
+    },
+    "天拖": {
+      "ways": [
+        1415686516
+      ],
+      "max_gap": 12,
+      "building_limit": 3
+    },
+    "一中心医院": {
+      "ways": [
+        85934684
+      ],
+      "max_gap": 9,
+      "building_limit": 3
+    },
+    "迎风道": {
+      "ways": [
+        1422978856
+      ],
+      "max_gap": 11,
+      "building_limit": 3
+    },
+    "水上公园东路": {
+      "ways": [
+        1534840638
+      ],
+      "max_gap": 6,
+      "building_limit": 3
+    },
+    "乐园道": {
+      "ways": [
+        1300952558,
+        1233479915
+      ],
+      "max_gap": 63,
+      "building_limit": 3
+    },
+    "尖山路": {
+      "ways": [
+        192573603
+      ],
+      "max_gap": 7,
+      "building_limit": 3
+    },
+    "医大二院": {
+      "ways": [
+        100623398
+      ],
+      "max_gap": 105,
+      "building_limit": 3
+    },
+    "福安大街": {
+      "ways": [
+        25203897
+      ],
+      "max_gap": 14,
+      "building_limit": 3
+    },
+    "王兰庄": {
+      "ways": [
+        894861943,
+        910757504
+      ],
+      "max_gap": 30,
+      "building_limit": 3
+    },
+    "宏源道": {
+      "ways": [
+        477946935
+      ],
+      "max_gap": 14,
+      "building_limit": 3
+    },
+    "芦北路": {
+      "ways": [
+        883096001
+      ],
+      "max_gap": 4,
+      "building_limit": 3
+    },
+    "赛达路": {
+      "ways": [
+        883096001
+      ],
+      "max_gap": 2,
+      "building_limit": 3
+    },
+    "会展中心": {
+      "ways": [
+        872968004
+      ],
+      "max_gap": 130,
+      "building_limit": 41
+    },
+    "太湖路": {
+      "ways": [
+        300174509
+      ],
+      "max_gap": 11,
+      "building_limit": 9
+    },
+    "泰达": {
+      "ways": [
+        1040222201
+      ],
+      "max_gap": 62,
+      "building_limit": 36
+    },
+    "塘沽": {
+      "ways": [
+        1425525618
+      ],
+      "max_gap": 22,
+      "building_limit": 11
+    },
+    "胡家园": {
+      "ways": [
+        1469402422
+      ],
+      "max_gap": 24,
+      "building_limit": 23
+    },
+    "军粮城": {
+      "ways": [
+        346507267
+      ],
+      "max_gap": 111,
+      "building_limit": 13
+    },
+    "小东庄": {
+      "ways": [
+        912813744
+      ],
+      "max_gap": 24,
+      "building_limit": 14
+    },
+    "新立": {
+      "ways": [
+        462457322
+      ],
+      "max_gap": 68,
+      "building_limit": 53
+    },
+    "张贵庄": {
+      "ways": [
+        350465157,
+        854392323
+      ],
+      "max_gap": 26,
+      "building_limit": 23
+    },
+    "二号桥": {
+      "ways": [
+        350465157,
+        854392323
+      ],
+      "max_gap": 25,
+      "building_limit": 22
+    },
+    "一号桥": {
+      "ways": [
+        854392323,
+        350465157
+      ],
+      "max_gap": 29,
+      "building_limit": 18
+    },
+    "东兴路": {
+      "ways": [
+        98103665,
+        1252065047
+      ],
+      "max_gap": 42,
+      "building_limit": 3
+    },
+    "十一经路": {
+      "ways": [
+        1225490246
+      ],
+      "max_gap": 5,
+      "building_limit": 3
+    },
+    "崂山道": {
+      "ways": [
+        909905618
+      ],
+      "max_gap": 10,
+      "building_limit": 3
+    },
+    "香山道": {
+      "ways": [
+        134020346
+      ],
+      "max_gap": 3,
+      "building_limit": 3
+    },
+    "万山道": {
+      "ways": [
+        1455317847
+      ],
+      "max_gap": 109,
+      "building_limit": 3
+    },
+    "方山道": {
+      "ways": [
+        858199588
+      ],
+      "max_gap": 47,
+      "building_limit": 3
+    },
+    "金贸产业园": {
+      "ways": [
+        670874591
+      ],
+      "max_gap": 18,
+      "building_limit": 3
+    },
+    "龙涵道": {
+      "ways": [
+        935330421
+      ],
+      "max_gap": 8,
+      "building_limit": 3
+    },
+    "环宇道": {
+      "ways": [
+        471127463
+      ],
+      "max_gap": 20,
+      "building_limit": 3
+    },
+    "柳林路": {
+      "ways": [
+        101513830
+      ],
+      "max_gap": 6,
+      "building_limit": 3
+    },
+    "微山路": {
+      "ways": [
+        1169230103
+      ],
+      "max_gap": 8,
+      "building_limit": 3
+    },
+    "玛钢厂": {
+      "ways": [
+        1418040622
+      ],
+      "max_gap": 7,
+      "building_limit": 3
+    },
+    "瑶环路": {
+      "ways": [
+        476130633,
+        476130715
+      ],
+      "max_gap": 40,
+      "building_limit": 3
+    },
+    "迎宾馆": {
+      "ways": [
+        856346998
+      ],
+      "max_gap": 20,
+      "building_limit": 3
+    },
+    "陈塘": {
+      "ways": [
+        863531105
+      ],
+      "max_gap": 24,
+      "building_limit": 3
+    },
+    "东江道": {
+      "ways": [
+        134210396
+      ],
+      "max_gap": 9,
+      "building_limit": 3
+    },
+    "学苑北路": {
+      "ways": [
+        101252221
+      ],
+      "max_gap": 24,
+      "building_limit": 3
+    },
+    "海河东路": {
+      "ways": [
+        1076749692
+      ],
+      "max_gap": 80,
+      "building_limit": 3
+    },
+    "招远路": {
+      "ways": [
+        886443711
+      ],
+      "max_gap": 9,
+      "building_limit": 3
+    },
+    "东丽文体中心": {
+      "ways": [
+        875760342
+      ],
+      "max_gap": 28,
+      "building_limit": 3
+    },
+    "驯海路": {
+      "ways": [
+        951911843
+      ],
+      "max_gap": 4,
+      "building_limit": 3
+    },
+    "东丽三经路": {
+      "ways": [
+        886444527
+      ],
+      "max_gap": 10,
+      "building_limit": 3
+    },
+    "东丽六经路": {
+      "ways": [
+        949339690
+      ],
+      "max_gap": 49,
+      "building_limit": 3
+    },
+    "精武": {
+      "ways": [
+        550215480,
+        477380547
+      ],
+      "max_gap": 34,
+      "building_limit": 3
+    },
+    "团泊健康城": {
+      "ways": [
+        348968130,
+        1423818068
+      ],
+      "max_gap": 28,
+      "building_limit": 3
+    },
+    "团泊医学园": {
+      "ways": [
+        1423921883,
+        1423921877
+      ],
+      "max_gap": 24,
+      "building_limit": 9
+    },
+    "东海路": {
+      "ways": [
+        545772424
+      ],
+      "max_gap": 72,
+      "building_limit": 39,
+      "station_rail": 1083272671,
+      "note": "轨道高架站房与西侧站外服务道路"
+    },
+    "南孙庄": {
+      "ways": [
+        954551031
+      ],
+      "max_gap": 15,
+      "building_limit": 2,
+      "note": "仅连接快照中可见的站前局部路网"
+    }
+  }
+}
