@@ -1,0 +1,149 @@
+{
+  "exit_refs": {},
+  "closed_exits": {
+    "花乡东桥": [
+      "A2",
+      "C"
+    ]
+  },
+  "road_approaches": {
+    "通运门": {
+      "B": {
+        "radius": 195,
+        "ways": [
+          664504083
+        ]
+      }
+    },
+    "宛平城": {
+      "C1": {
+        "radius": 100,
+        "ways": [
+          113965450
+        ]
+      },
+      "D": {
+        "radius": 100,
+        "ways": [
+          890766675
+        ]
+      }
+    },
+    "苏庄": {
+      "A1": {
+        "radius": 130,
+        "ways": [
+          230625981
+        ]
+      },
+      "A2": {
+        "radius": 170,
+        "ways": [
+          230625981
+        ]
+      },
+      "B": {
+        "radius": 120,
+        "ways": [
+          877658170
+        ]
+      }
+    },
+    "万安": {
+      "出口": {
+        "radius": 145,
+        "ways": [
+          227883159,
+          1181447911
+        ]
+      },
+      "地铁口-万安": {
+        "radius": 145,
+        "ways": [
+          227883159,
+          1181447911
+        ]
+      }
+    }
+  },
+  "hub_approaches": {
+    "朝阳站": [
+      {
+        "ref": "出口",
+        "way": 1344152714,
+        "max_gap_m": 150,
+        "extra_m": 45,
+        "label": "朝阳站公共通廊西侧"
+      }
+    ],
+    "北京南站": [
+      {
+        "ref": "A",
+        "way": 955932500,
+        "max_gap_m": 170,
+        "extra_m": 55,
+        "label": "北广场"
+      },
+      {
+        "ref": "C",
+        "way": 1169655796,
+        "max_gap_m": 215,
+        "extra_m": 55,
+        "label": "南广场"
+      }
+    ],
+    "北京西站": [
+      {
+        "ref": "3",
+        "way": 983419884,
+        "max_gap_m": 120,
+        "extra_m": 50,
+        "label": "北广场"
+      },
+      {
+        "ref": "4",
+        "way": 983419895,
+        "max_gap_m": 120,
+        "extra_m": 50,
+        "label": "南广场"
+      }
+    ],
+    "清河站": [
+      {
+        "ref": "南1口",
+        "way": 1002010681,
+        "max_gap_m": 85,
+        "extra_m": 55,
+        "label": "西广场"
+      }
+    ],
+    "2号航站楼": [
+      {
+        "ref": "地铁口-2号停车场",
+        "way": 154084471,
+        "max_gap_m": 130,
+        "extra_m": 55,
+        "label": "T2 停车楼公共通道"
+      }
+    ],
+    "3号航站楼": [
+      {
+        "ref": "入楼",
+        "way": 1388704568,
+        "max_gap_m": 175,
+        "extra_m": 55,
+        "label": "T3 停车楼公共通道"
+      }
+    ]
+  },
+  "sources": {
+    "朝阳站": "https://zdzqgw.beijing.gov.cn/zqfw/bjcyzdq/bjcyzzqdt/202412/t20241216_3966606.html",
+    "北京南站": "https://zdzqgw.beijing.gov.cn/zqfw/bjnzdq/bjnzzqyd/202009/t20200908_2012574.html",
+    "北京西站": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260311_4554596.html",
+    "清河站": "https://zdzqgw.beijing.gov.cn/zqfw/qhzdq/qhzzqjs/202008/t20200821_1988566.html",
+    "首都机场": "https://www.bcia.com.cn/dtjcx.html",
+    "通运门": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202607/t20260701_4741334.html",
+    "西郊线": "https://jtw.beijing.gov.cn/xxgk/xwfbh/201912/t20191209_1007565.html",
+    "车站通行信息": "https://www.bjsubway.com/station/wzass/"
+  }
+}
