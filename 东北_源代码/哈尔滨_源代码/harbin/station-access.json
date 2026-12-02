@@ -1,0 +1,126 @@
+{
+  "exit_refs": {},
+  "closed_exits": {},
+  "road_approaches": {
+    "同江路": {
+      "1": {
+        "radius": 85,
+        "ways": [
+          674141183
+        ]
+      },
+      "2": {
+        "radius": 145,
+        "ways": [
+          674141190
+        ]
+      }
+    },
+    "大耿家": {
+      "1A": {
+        "radius": 215,
+        "ways": [
+          956009075
+        ]
+      }
+    },
+    "东北农业大学": {
+      "1": {
+        "radius": 100,
+        "ways": [
+          1054142493
+        ]
+      },
+      "2": {
+        "radius": 105,
+        "ways": [
+          1054142493
+        ]
+      },
+      "3": {
+        "radius": 110,
+        "ways": [
+          1088968626
+        ]
+      }
+    },
+    "肿瘤医院": {
+      "1": {
+        "radius": 95,
+        "ways": [
+          35472639
+        ]
+      },
+      "2": {
+        "radius": 95,
+        "ways": [
+          35472639
+        ]
+      },
+      "3": {
+        "radius": 95,
+        "ways": [
+          35472639
+        ]
+      },
+      "4": {
+        "radius": 95,
+        "ways": [
+          35472639
+        ]
+      }
+    },
+    "哈达": {
+      "1": {
+        "radius": 125,
+        "ways": [
+          1445985821
+        ]
+      },
+      "3": {
+        "radius": 120,
+        "ways": [
+          1090885433
+        ]
+      }
+    },
+    "和兴路": {
+      "3": {
+        "radius": 82,
+        "ways": [
+          393513528
+        ]
+      },
+      "2a": {
+        "radius": 92,
+        "ways": [
+          34652411
+        ]
+      },
+      "2A": {
+        "radius": 92,
+        "ways": [
+          34652411
+        ]
+      }
+    }
+  },
+  "sources": {
+    "东北农业大学": [
+      "https://jt.dushiquan.net/haerbin/station_4415/"
+    ],
+    "肿瘤医院": [
+      "https://mjt.dushiquan.net/haerbin/station_4426/",
+      "https://hmucancerhospital.hrbmu.edu.cn/jyzn/jtzn.htm"
+    ],
+    "大耿家": [
+      "https://www.weibo.com/ttarticle/p/show?id=2309404682940948021275"
+    ],
+    "entrance_points": [
+      "https://map.baidu.com/"
+    ],
+    "walkway_geometry": [
+      "https://www.openstreetmap.org/copyright"
+    ]
+  }
+}
