@@ -1,0 +1,295 @@
+{
+  "known_links": {},
+  "station_areas": {
+    "莲花路口": {
+      "ways": [
+        404848553
+      ],
+      "max_gap": 2,
+      "building_limit": 3
+    },
+    "乌石浦": {
+      "ways": [
+        913386129,
+        913386126
+      ],
+      "max_gap": 22,
+      "building_limit": 3
+    },
+    "塘边": {
+      "ways": [
+        521561655
+      ],
+      "max_gap": 4,
+      "building_limit": 3
+    },
+    "火炬园": {
+      "ways": [
+        127474856
+      ],
+      "max_gap": 11,
+      "building_limit": 3
+    },
+    "杏林村": {
+      "ways": [
+        663175128
+      ],
+      "max_gap": 99,
+      "building_limit": 3
+    },
+    "诚毅广场": {
+      "ways": [
+        360946661
+      ],
+      "max_gap": 16,
+      "building_limit": 3
+    },
+    "集美软件园": {
+      "ways": [
+        933811035
+      ],
+      "max_gap": 82,
+      "building_limit": 3
+    },
+    "集美大道": {
+      "ways": [
+        895649837
+      ],
+      "max_gap": 2,
+      "building_limit": 3
+    },
+    "厦门北站": {
+      "ways": [
+        1469892487
+      ],
+      "max_gap": 200,
+      "building_limit": 65,
+      "note": "综合交通枢纽站厅至西南侧岩通路的估算连接"
+    },
+    "岩内": {
+      "ways": [
+        295862116
+      ],
+      "max_gap": 36,
+      "building_limit": 3
+    },
+    "东瑶": {
+      "ways": [
+        895550119
+      ],
+      "max_gap": 24,
+      "building_limit": 3
+    },
+    "鼎美": {
+      "ways": [
+        1084902961,
+        1084902963
+      ],
+      "max_gap": 29,
+      "building_limit": 3
+    },
+    "马銮中心": {
+      "ways": [
+        1084902963,
+        1084902964
+      ],
+      "max_gap": 29,
+      "building_limit": 3
+    },
+    "蔡厝": {
+      "ways": [
+        540939450
+      ],
+      "max_gap": 39,
+      "building_limit": 3
+    },
+    "后村": {
+      "ways": [
+        540939450,
+        541094422
+      ],
+      "max_gap": 52,
+      "building_limit": 3
+    },
+    "浦边": {
+      "ways": [
+        541094467
+      ],
+      "max_gap": 10,
+      "building_limit": 3
+    },
+    "翔安市民公园": {
+      "ways": [
+        1415079567
+      ],
+      "max_gap": 11,
+      "building_limit": 3
+    },
+    "鼓锣": {
+      "ways": [
+        540977568
+      ],
+      "max_gap": 7,
+      "building_limit": 3
+    },
+    "林前": {
+      "ways": [
+        875752704
+      ],
+      "max_gap": 9,
+      "building_limit": 3
+    },
+    "洪坑": {
+      "ways": [
+        1066307049
+      ],
+      "max_gap": 10,
+      "building_limit": 3
+    },
+    "湖里创新园": {
+      "ways": [
+        177694994
+      ],
+      "max_gap": 9,
+      "building_limit": 3
+    },
+    "坂尚": {
+      "ways": [
+        128827139
+      ],
+      "max_gap": 7,
+      "building_limit": 3
+    },
+    "安兜": {
+      "ways": [
+        177694994,
+        1588092625
+      ],
+      "max_gap": 41,
+      "building_limit": 3
+    },
+    "小东山": {
+      "ways": [
+        127474856
+      ],
+      "max_gap": 6,
+      "building_limit": 3
+    },
+    "华荣路": {
+      "ways": [
+        1584852338
+      ],
+      "max_gap": 15,
+      "building_limit": 3
+    },
+    "湖里公园": {
+      "ways": [
+        106280956,
+        129196604
+      ],
+      "max_gap": 39,
+      "building_limit": 3
+    },
+    "人才中心": {
+      "ways": [
+        474934990
+      ],
+      "max_gap": 3,
+      "building_limit": 3
+    },
+    "厦门火车站": {
+      "ways": [
+        441793403
+      ],
+      "max_gap": 11,
+      "building_limit": 3
+    },
+    "集美软件园北": {
+      "ways": [
+        933811051
+      ],
+      "max_gap": 96,
+      "building_limit": 3
+    },
+    "后溪": {
+      "ways": [
+        933811063
+      ],
+      "max_gap": 61,
+      "building_limit": 3
+    },
+    "官浔": {
+      "ways": [
+        1193547410
+      ],
+      "max_gap": 177,
+      "building_limit": 3,
+      "note": "仅接入站点西侧服务道路，避开海翔大道主线"
+    },
+    "城场": {
+      "ways": [
+        200759458
+      ],
+      "max_gap": 37,
+      "building_limit": 3
+    },
+    "前浯": {
+      "ways": [
+        839875788
+      ],
+      "max_gap": 39,
+      "building_limit": 3
+    },
+    "华侨大学": {
+      "ways": [
+        179408266,
+        472081156
+      ],
+      "max_gap": 23,
+      "building_limit": 3
+    },
+    "杏林湾": {
+      "ways": [
+        166408263
+      ],
+      "max_gap": 10,
+      "building_limit": 3
+    },
+    "杏滨": {
+      "ways": [
+        149330709
+      ],
+      "max_gap": 126,
+      "building_limit": 3
+    },
+    "林埭": {
+      "ways": [
+        1444313995
+      ],
+      "max_gap": 50,
+      "building_limit": 3
+    },
+    "角美东": {
+      "ways": [
+        757453310
+      ],
+      "max_gap": 152,
+      "building_limit": 3
+    },
+    "角美中心": {
+      "ways": [
+        1442513768,
+        1442513761
+      ],
+      "max_gap": 159,
+      "building_limit": 3
+    },
+    "角江路": {
+      "ways": [
+        730240629
+      ],
+      "max_gap": 7,
+      "building_limit": 3
+    }
+  }
+}
