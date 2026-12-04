@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+*.osm.pbf
+*.pkl
+/shenzhen/shenzhen-walk.svg
