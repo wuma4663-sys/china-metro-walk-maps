@@ -1,0 +1,395 @@
+{
+  "known_links": {
+    "秀厢": [
+      {
+        "exit": 9048046334,
+        "way": 1546535666,
+        "max_gap": 258,
+        "building_limit": 3,
+        "note": "A 口至同侧北段生活道路；中间步道缺绘"
+      }
+    ]
+  },
+  "station_areas": {
+    "百花岭": {
+      "ways": [
+        838558131,
+        1373911841
+      ],
+      "max_gap": 51,
+      "building_limit": 3
+    },
+    "凤岭": {
+      "ways": [
+        1006058179,
+        641863765
+      ],
+      "max_gap": 29,
+      "building_limit": 3,
+      "note": "地下站厅对应民族大道两侧出入口"
+    },
+    "万象城": {
+      "ways": [
+        1006058178,
+        677096973
+      ],
+      "max_gap": 20,
+      "building_limit": 3
+    },
+    "南湖": {
+      "ways": [
+        394057399
+      ],
+      "max_gap": 9,
+      "building_limit": 3
+    },
+    "麻村": {
+      "ways": [
+        389881191
+      ],
+      "max_gap": 9,
+      "building_limit": 3
+    },
+    "民族广场": {
+      "ways": [
+        395689292
+      ],
+      "max_gap": 6,
+      "building_limit": 3
+    },
+    "新民路": {
+      "ways": [
+        661278617,
+        923687063
+      ],
+      "max_gap": 17,
+      "building_limit": 3,
+      "note": "地下站厅对应民族大道两侧出入口"
+    },
+    "白苍岭": {
+      "ways": [
+        389171241
+      ],
+      "max_gap": 5,
+      "building_limit": 3
+    },
+    "动物园": {
+      "ways": [
+        839607630
+      ],
+      "max_gap": 9,
+      "building_limit": 3
+    },
+    "民族大学": {
+      "ways": [
+        476363511
+      ],
+      "max_gap": 8,
+      "building_limit": 3
+    },
+    "西乡塘客运站": {
+      "ways": [
+        538389675
+      ],
+      "max_gap": 16,
+      "building_limit": 3
+    },
+    "平良立交": {
+      "ways": [
+        1416026169,
+        999516263
+      ],
+      "max_gap": 30,
+      "building_limit": 3
+    },
+    "那福路": {
+      "ways": [
+        1416026167,
+        1416026189
+      ],
+      "max_gap": 29,
+      "building_limit": 3
+    },
+    "玉岭路": {
+      "ways": [
+        1416026171,
+        1013980544
+      ],
+      "max_gap": 26,
+      "building_limit": 3
+    },
+    "玉洞": {
+      "ways": [
+        1039498389,
+        1130543017
+      ],
+      "max_gap": 31,
+      "building_limit": 3
+    },
+    "金象": {
+      "ways": [
+        970921656,
+        1034795645
+      ],
+      "max_gap": 23,
+      "building_limit": 3
+    },
+    "石子塘": {
+      "ways": [
+        497493944
+      ],
+      "max_gap": 25,
+      "building_limit": 3
+    },
+    "大沙田": {
+      "ways": [
+        1022859145,
+        1022859142
+      ],
+      "max_gap": 25,
+      "building_limit": 3
+    },
+    "江南客运站": {
+      "ways": [
+        609655899
+      ],
+      "max_gap": 13,
+      "building_limit": 3
+    },
+    "亭洪路": {
+      "ways": [
+        394289073
+      ],
+      "max_gap": 6,
+      "building_limit": 3
+    },
+    "福建园": {
+      "ways": [
+        1061359550
+      ],
+      "max_gap": 19,
+      "building_limit": 3
+    },
+    "南宁剧场": {
+      "ways": [
+        395680051
+      ],
+      "max_gap": 8,
+      "building_limit": 3
+    },
+    "北湖北路": {
+      "ways": [
+        548381148,
+        1160101918
+      ],
+      "max_gap": 112,
+      "building_limit": 3
+    },
+    "秀峰路": {
+      "ways": [
+        548381148
+      ],
+      "max_gap": 4,
+      "building_limit": 3
+    },
+    "邕武路": {
+      "ways": [
+        908428609
+      ],
+      "max_gap": 8,
+      "building_limit": 3
+    },
+    "兴桂路": {
+      "ways": [
+        808851767
+      ],
+      "max_gap": 11,
+      "building_limit": 3
+    },
+    "小鸡村": {
+      "ways": [
+        839655975
+      ],
+      "max_gap": 31,
+      "building_limit": 18
+    },
+    "长堽路": {
+      "ways": [
+        1582298266,
+        1029283448
+      ],
+      "max_gap": 47,
+      "building_limit": 3
+    },
+    "东葛路": {
+      "ways": [
+        395689331
+      ],
+      "max_gap": 7,
+      "building_limit": 3
+    },
+    "滨湖路": {
+      "ways": [
+        1114829480
+      ],
+      "max_gap": 3,
+      "building_limit": 3
+    },
+    "市博物馆": {
+      "ways": [
+        1311041600
+      ],
+      "max_gap": 16,
+      "building_limit": 3
+    },
+    "楞塘村": {
+      "ways": [
+        810358935,
+        933773673
+      ],
+      "max_gap": 46,
+      "building_limit": 3
+    },
+    "良庆大桥南": {
+      "ways": [
+        1036307194
+      ],
+      "max_gap": 9,
+      "building_limit": 3
+    },
+    "飞龙路": {
+      "ways": [
+        819253438
+      ],
+      "max_gap": 7,
+      "building_limit": 3
+    },
+    "玉象路": {
+      "ways": [
+        548408556,
+        395910136
+      ],
+      "max_gap": 36,
+      "building_limit": 3
+    },
+    "五象岭": {
+      "ways": [
+        548408555,
+        1391135203
+      ],
+      "max_gap": 26,
+      "building_limit": 3
+    },
+    "通源路": {
+      "ways": [
+        497511735
+      ],
+      "max_gap": 11,
+      "building_limit": 3
+    },
+    "金阳路": {
+      "ways": [
+        1044653784,
+        497511728
+      ],
+      "max_gap": 22,
+      "building_limit": 3
+    },
+    "那洪立交": {
+      "ways": [
+        1044462250,
+        1044462282
+      ],
+      "max_gap": 26,
+      "building_limit": 26
+    },
+    "那历村": {
+      "ways": [
+        1044462295
+      ],
+      "max_gap": 12,
+      "building_limit": 12
+    },
+    "洪运路": {
+      "ways": [
+        1039762156
+      ],
+      "max_gap": 4,
+      "building_limit": 3
+    },
+    "国凯大道": {
+      "ways": [
+        497511762,
+        497511764
+      ],
+      "max_gap": 47,
+      "building_limit": 3
+    },
+    "金凯路": {
+      "ways": [
+        1044653847,
+        253642717
+      ],
+      "max_gap": 28,
+      "building_limit": 18
+    },
+    "江南公园": {
+      "ways": [
+        1044653799,
+        1552205447
+      ],
+      "max_gap": 31,
+      "building_limit": 13
+    },
+    "周家坡": {
+      "ways": [
+        809681794
+      ],
+      "max_gap": 4,
+      "building_limit": 3
+    },
+    "五一立交": {
+      "ways": [
+        394294430
+      ],
+      "max_gap": 147,
+      "building_limit": 132,
+      "note": "经标注为地下层的站房接入五一路"
+    },
+    "新秀公园": {
+      "ways": [
+        620223078
+      ],
+      "max_gap": 4,
+      "building_limit": 4
+    },
+    "秀灵路": {
+      "ways": [
+        388863457
+      ],
+      "max_gap": 8,
+      "building_limit": 7
+    },
+    "狮山公园": {
+      "ways": [
+        389179058
+      ],
+      "max_gap": 8,
+      "building_limit": 8
+    },
+    "邕宾立交": {
+      "ways": [
+        388989292
+      ],
+      "max_gap": 12,
+      "building_limit": 12
+    },
+    "金桥客运站": {
+      "ways": [
+        1040471110
+      ],
+      "max_gap": 3,
+      "building_limit": 3
+    }
+  }
+}
