@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+*.osm.pbf
+*.pkl
+/fuzhou/fuzhou-walk.svg
