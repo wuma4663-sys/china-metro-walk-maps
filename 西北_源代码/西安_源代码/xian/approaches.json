@@ -1,0 +1,115 @@
+{
+  "known_links": {
+    "北槐": [
+      {
+        "exit": 8968357494,
+        "way": 237117713,
+        "max_gap": 59,
+        "building_limit": 3
+      }
+    ],
+    "西安东站": [
+      {
+        "exit": 13983518591,
+        "way": 1537699269,
+        "max_gap": 82,
+        "building_limit": 53
+      },
+      {
+        "exit": 13983518592,
+        "way": 1537699271,
+        "max_gap": 87,
+        "building_limit": 55
+      }
+    ],
+    "造字台": [
+      {
+        "exit": 9032498700,
+        "way": 764116239,
+        "max_gap": 74,
+        "building_limit": 3
+      },
+      {
+        "exit": 9032498698,
+        "way": 93484768,
+        "max_gap": 94,
+        "building_limit": 3
+      }
+    ],
+    "田王": [
+      {
+        "exit": 9034095986,
+        "way": 589143309,
+        "max_gap": 63,
+        "building_limit": 3
+      }
+    ],
+    "安谷": [
+      {
+        "exit": 11211304423,
+        "way": 36974292,
+        "max_gap": 9,
+        "building_limit": 3
+      },
+      {
+        "exit": 11211304426,
+        "way": 256013627,
+        "max_gap": 19,
+        "building_limit": 3
+      }
+    ],
+    "桃花潭": [
+      {
+        "exit": 9021609441,
+        "way": 402912028,
+        "max_gap": 13,
+        "building_limit": 4
+      }
+    ],
+    "新筑": [
+      {
+        "exit": 9064081641,
+        "way": 979815097,
+        "max_gap": 34,
+        "building_limit": 3
+      },
+      {
+        "exit": 9064081643,
+        "way": 982280279,
+        "max_gap": 42,
+        "building_limit": 3
+      }
+    ],
+    "植物园": [
+      {
+        "exit": 13421571593,
+        "way": 267205281,
+        "max_gap": 23,
+        "building_limit": 3
+      }
+    ],
+    "秦汉新城": [
+      {
+        "exit": 14405295718,
+        "way": 792614150,
+        "max_gap": 9,
+        "building_limit": 3
+      },
+      {
+        "exit": 14405295721,
+        "way": 792614155,
+        "max_gap": 39,
+        "building_limit": 3
+      }
+    ]
+  },
+  "station_areas": {
+    "机场": {
+      "ways": [
+        1482563583
+      ],
+      "max_gap": 6,
+      "building_limit": 6
+    }
+  }
+}
