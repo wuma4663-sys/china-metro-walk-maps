@@ -1,0 +1,34 @@
+{
+  "天河潭": {
+    "source": "https://www.gzstv.com/a/07c0ed6769b9484eb56005365290e0a2",
+    "approaches": {"A1": {"radius": 90, "ways": [99821260]}}
+  },
+  "中曹司": {
+    "source": "https://www.gzstv.com/a/7905c175c9ba40c483a5f31d8a4afe3e",
+    "approaches": {"B": {"radius": 80, "ways": [671337133]}, "F": {"radius": 135, "ways": [475686359]}}
+  },
+  "新寨": {
+    "source": "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%AF%A8%E7%AB%99",
+    "approaches": {"A": {"radius": 85, "ways": [101692845]}, "B": {"radius": 105, "ways": [1119777047]}}
+  },
+  "阳关": {
+    "source": "https://www.sohu.com/a/277408653_822192",
+    "approaches": {"A": {"radius": 90, "ways": [671094704, 1212624540]}, "B": {"radius": 95, "ways": [671094704, 671094703]}, "D": {"radius": 100, "ways": [540233057]}}
+  },
+  "白云北路": {
+    "source": "https://zh.wikipedia.org/wiki/%E7%99%BD%E4%BA%91%E5%8C%97%E8%B7%AF%E7%AB%99",
+    "approaches": {"C": {"radius": 115, "ways": [540233081]}}
+  },
+  "甘荫塘": {
+    "source": "https://movement.gzstv.com/news/detail/HPgxa0/",
+    "approaches": {"C": {"radius": 170, "ways": [542459824]}}
+  },
+  "贵州大学": {
+    "source": "https://zh.wikipedia.org/wiki/%E8%B2%B4%E5%B7%9E%E5%A4%A7%E5%AD%B8%E7%AB%99",
+    "approaches": {"B": {"radius": 135, "ways": [593434787]}, "C": {"radius": 105, "ways": [593434787]}}
+  },
+  "花溪公园": {
+    "source": "https://bkso.baidu.com/item/%E8%8A%B1%E6%BA%AA%E5%85%AC%E5%9B%AD%E7%AB%99/60787173",
+    "approaches": {"D": {"radius": 175, "ways": [503421302]}, "A": {"radius": 175, "ways": [1226711982]}}
+  }
+}
