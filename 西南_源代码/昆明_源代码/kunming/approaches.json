@@ -1,0 +1,60 @@
+{
+  "known_links": {},
+  "station_areas": {
+    "新亚洲体育城": {
+      "ways": [
+        1503818141,
+        1123275268
+      ],
+      "max_gap": 31,
+      "building_limit": 3
+    },
+    "东部汽车站": {
+      "ways": [
+        1518599317
+      ],
+      "max_gap": 41,
+      "building_limit": 32
+    },
+    "机场中心": {
+      "ways": [
+        1501232194
+      ],
+      "max_gap": 22,
+      "building_limit": 5,
+      "allowance": 65,
+      "public_hub_path": true
+    },
+    "机场前": {
+      "ways": [
+        1490925061
+      ],
+      "max_gap": 37,
+      "building_limit": 3
+    },
+    "大板桥": {
+      "ways": [
+        758395981
+      ],
+      "max_gap": 19,
+      "building_limit": 13
+    },
+    "东郊路": {
+      "ways": [
+        1292274906,
+        1292274908
+      ],
+      "max_gap": 34,
+      "building_limit": 3
+    },
+    "昆明南火车站": {
+      "ways": [
+        1513065532
+      ],
+      "max_gap": 8,
+      "building_limit": 8,
+      "allowance": 40,
+      "public_hub_path": true
+    }
+  }
+}
