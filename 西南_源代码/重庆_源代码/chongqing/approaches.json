@@ -1,0 +1,1525 @@
+{
+  "known_links": {},
+  "station_areas": {
+    "璧山": {
+      "ways": [
+        1046092117,
+        1317400943
+      ],
+      "max_gap": 32,
+      "building_limit": 26,
+      "allowance": 55
+    },
+    "尖顶坡": {
+      "ways": [
+        1235185566
+      ],
+      "max_gap": 32,
+      "building_limit": 32,
+      "allowance": 55
+    },
+    "大学城": {
+      "ways": [
+        438482701
+      ],
+      "max_gap": 8,
+      "building_limit": 8,
+      "allowance": 55
+    },
+    "陈家桥": {
+      "ways": [
+        1544593852,
+        478853441
+      ],
+      "max_gap": 65,
+      "building_limit": 65,
+      "allowance": 55
+    },
+    "微电园": {
+      "ways": [
+        413060367
+      ],
+      "max_gap": 11,
+      "building_limit": 11,
+      "allowance": 55
+    },
+    "赖家桥": {
+      "ways": [
+        533393357
+      ],
+      "max_gap": 65,
+      "building_limit": 21,
+      "allowance": 55
+    },
+    "双碑": {
+      "ways": [
+        531275561
+      ],
+      "max_gap": 92,
+      "building_limit": 21,
+      "allowance": 55
+    },
+    "石井坡": {
+      "ways": [
+        742760480
+      ],
+      "max_gap": 8,
+      "building_limit": 7,
+      "allowance": 55
+    },
+    "歇台子": {
+      "ways": [
+        1526472156,
+        1479638495
+      ],
+      "max_gap": 53,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "石油路": {
+      "ways": [
+        1323705420
+      ],
+      "max_gap": 14,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "大坪": {
+      "ways": [
+        1277608920
+      ],
+      "max_gap": 15,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "佛图关": {
+      "ways": [
+        1274937993,
+        809248580
+      ],
+      "max_gap": 74,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "袁家岗": {
+      "ways": [
+        961744305,
+        1550489992
+      ],
+      "max_gap": 28,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "谢家湾": {
+      "ways": [
+        1550137882,
+        1553230485
+      ],
+      "max_gap": 39,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "动物园": {
+      "ways": [
+        413170409
+      ],
+      "max_gap": 10,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "大堰村": {
+      "ways": [
+        76565651
+      ],
+      "max_gap": 11,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "马王场": {
+      "ways": [
+        1418240022,
+        736370021
+      ],
+      "max_gap": 75,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "平安": {
+      "ways": [
+        395214570
+      ],
+      "max_gap": 58,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "大渡口": {
+      "ways": [
+        76564405,
+        1549883642
+      ],
+      "max_gap": 65,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "新山村": {
+      "ways": [
+        1025559739
+      ],
+      "max_gap": 35,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "建桥": {
+      "ways": [
+        410953218
+      ],
+      "max_gap": 57,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "白居寺": {
+      "ways": [
+        816367693
+      ],
+      "max_gap": 131,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "大江": {
+      "ways": [
+        1567374849
+      ],
+      "max_gap": 10,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "鱼洞": {
+      "ways": [
+        630291532
+      ],
+      "max_gap": 36,
+      "building_limit": 20,
+      "allowance": 55
+    },
+    "江北机场T2航站楼": {
+      "ways": [
+        328771830
+      ],
+      "max_gap": 58,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "碧津": {
+      "ways": [
+        248210278
+      ],
+      "max_gap": 29,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "双龙": {
+      "ways": [
+        103288193
+      ],
+      "max_gap": 5,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "回兴": {
+      "ways": [
+        247168324
+      ],
+      "max_gap": 68,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "长福路": {
+      "ways": [
+        247614192
+      ],
+      "max_gap": 98,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "翠云": {
+      "ways": [
+        1096304267,
+        247614194
+      ],
+      "max_gap": 184,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "园博园": {
+      "ways": [
+        247609142,
+        247164520
+      ],
+      "max_gap": 77,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "鸳鸯": {
+      "ways": [
+        1008797470,
+        246992225
+      ],
+      "max_gap": 181,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "金童路": {
+      "ways": [
+        773885640,
+        247011244
+      ],
+      "max_gap": 140,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "金渝": {
+      "ways": [
+        246993662
+      ],
+      "max_gap": 101,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "龙头寺": {
+      "ways": [
+        1548195374
+      ],
+      "max_gap": 7,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "狮子坪": {
+      "ways": [
+        671267728
+      ],
+      "max_gap": 9,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "唐家院子": {
+      "ways": [
+        390603345
+      ],
+      "max_gap": 12,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "郑家院子": {
+      "ways": [
+        671255603,
+        458576588
+      ],
+      "max_gap": 39,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "嘉州路": {
+      "ways": [
+        1535139023,
+        822637045
+      ],
+      "max_gap": 94,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "铜元局": {
+      "ways": [
+        865780468,
+        865780466
+      ],
+      "max_gap": 39,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "南坪": {
+      "ways": [
+        1284429604
+      ],
+      "max_gap": 13,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "四公里": {
+      "ways": [
+        534924940
+      ],
+      "max_gap": 70,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "重庆工商大学": {
+      "ways": [
+        583132465,
+        128516733
+      ],
+      "max_gap": 99,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "重庆交通大学": {
+      "ways": [
+        1416267292,
+        1415110291
+      ],
+      "max_gap": 164,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "八公里": {
+      "ways": [
+        1085085702
+      ],
+      "max_gap": 119,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "麒龙": {
+      "ways": [
+        733072416
+      ],
+      "max_gap": 34,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "九公里": {
+      "ways": [
+        1548330653
+      ],
+      "max_gap": 72,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "岔路口": {
+      "ways": [
+        1331866853
+      ],
+      "max_gap": 60,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "大山村": {
+      "ways": [
+        1041054447,
+        1041054448
+      ],
+      "max_gap": 97,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "学堂湾": {
+      "ways": [
+        863183795
+      ],
+      "max_gap": 138,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "鱼胡路": {
+      "ways": [
+        1557200287
+      ],
+      "max_gap": 68,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "金竹": {
+      "ways": [
+        1568011445
+      ],
+      "max_gap": 183,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "空港广场": {
+      "ways": [
+        1538928636
+      ],
+      "max_gap": 7,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "高堡湖": {
+      "ways": [
+        147673551
+      ],
+      "max_gap": 8,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "观月路": {
+      "ways": [
+        1028291770
+      ],
+      "max_gap": 6,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "莲花": {
+      "ways": [
+        147673556,
+        569758308
+      ],
+      "max_gap": 83,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "举人坝": {
+      "ways": [
+        993861759
+      ],
+      "max_gap": 68,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "黄岭": {
+      "ways": [
+        1055030851
+      ],
+      "max_gap": 15,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "石船": {
+      "ways": [
+        531285312,
+        1273061661
+      ],
+      "max_gap": 55,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "桐梓林": {
+      "ways": [
+        1349245668,
+        1273081653
+      ],
+      "max_gap": 73,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "高石塔": {
+      "ways": [
+        1385378465
+      ],
+      "max_gap": 14,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "龙兴": {
+      "ways": [
+        1385378452
+      ],
+      "max_gap": 16,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "龙驿大道": {
+      "ways": [
+        400997492
+      ],
+      "max_gap": 4,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "三板溪": {
+      "ways": [
+        1520709442
+      ],
+      "max_gap": 11,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "复盛": {
+      "ways": [
+        1121863493,
+        744715213
+      ],
+      "max_gap": 56,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "石河清": {
+      "ways": [
+        103279543
+      ],
+      "max_gap": 34,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "雁坪": {
+      "ways": [
+        531285319
+      ],
+      "max_gap": 6,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "果园物流枢纽": {
+      "ways": [
+        531285293
+      ],
+      "max_gap": 6,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "鹿栖": {
+      "ways": [
+        1446724509
+      ],
+      "max_gap": 39,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "铁山坪": {
+      "ways": [
+        1582098568,
+        1501212297
+      ],
+      "max_gap": 65,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "唐家沱": {
+      "ways": [
+        1292380830
+      ],
+      "max_gap": 35,
+      "building_limit": 13,
+      "allowance": 55
+    },
+    "太平冲": {
+      "ways": [
+        155824544
+      ],
+      "max_gap": 29,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "港城": {
+      "ways": [
+        1537802764
+      ],
+      "max_gap": 3,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "黑石子": {
+      "ways": [
+        1537305029
+      ],
+      "max_gap": 52,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "寸滩": {
+      "ways": [
+        1064262944
+      ],
+      "max_gap": 9,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "重庆北站北广场": {
+      "ways": [
+        1413164052
+      ],
+      "max_gap": 2,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "民安大道": {
+      "ways": [
+        534915477
+      ],
+      "max_gap": 2,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "龙溪": {
+      "ways": [
+        1032461883
+      ],
+      "max_gap": 4,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "大石坝": {
+      "ways": [
+        91790765
+      ],
+      "max_gap": 5,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "盘溪": {
+      "ways": [
+        1576329226
+      ],
+      "max_gap": 29,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "玉带山": {
+      "ways": [
+        1097463166
+      ],
+      "max_gap": 13,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "石马河立交": {
+      "ways": [
+        1356932353
+      ],
+      "max_gap": 8,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "跳磴": {
+      "ways": [
+        1020462444,
+        1552711052
+      ],
+      "max_gap": 97,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "华岩中心": {
+      "ways": [
+        533400334
+      ],
+      "max_gap": 13,
+      "building_limit": 8,
+      "allowance": 55
+    },
+    "金建路": {
+      "ways": [
+        91097858,
+        1035075430
+      ],
+      "max_gap": 72,
+      "building_limit": 46,
+      "allowance": 55
+    },
+    "中梁山": {
+      "ways": [
+        1346551932
+      ],
+      "max_gap": 10,
+      "building_limit": 10,
+      "allowance": 55
+    },
+    "半山": {
+      "ways": [
+        1346551935
+      ],
+      "max_gap": 8,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "华成路": {
+      "ways": [
+        76564724
+      ],
+      "max_gap": 11,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "华岩寺": {
+      "ways": [
+        1524861814,
+        1027623933
+      ],
+      "max_gap": 60,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "石新路": {
+      "ways": [
+        538555847,
+        815550122
+      ],
+      "max_gap": 47,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "忠恕沱": {
+      "ways": [
+        533172494,
+        1491375866
+      ],
+      "max_gap": 124,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "冉家坝": {
+      "ways": [
+        90699547
+      ],
+      "max_gap": 3,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "人和": {
+      "ways": [
+        1481651510
+      ],
+      "max_gap": 9,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "和睦路": {
+      "ways": [
+        1013663260
+      ],
+      "max_gap": 30,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "湖霞街": {
+      "ways": [
+        1025991772
+      ],
+      "max_gap": 140,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "丹鹤": {
+      "ways": [
+        1536136734
+      ],
+      "max_gap": 9,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "园博中心": {
+      "ways": [
+        247609142,
+        1478722562
+      ],
+      "max_gap": 73,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "玉河沟": {
+      "ways": [
+        1445198919,
+        1445198932
+      ],
+      "max_gap": 85,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "椿萱大道": {
+      "ways": [
+        1453031226
+      ],
+      "max_gap": 9,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "茶园": {
+      "ways": [
+        1551714304,
+        1028710290
+      ],
+      "max_gap": 88,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "邱家湾": {
+      "ways": [
+        1232997100
+      ],
+      "max_gap": 8,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "上新街": {
+      "ways": [
+        739457450
+      ],
+      "max_gap": 15,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "黄泥塝": {
+      "ways": [
+        706084057
+      ],
+      "max_gap": 20,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "大竹林": {
+      "ways": [
+        306588232
+      ],
+      "max_gap": 11,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "康庄": {
+      "ways": [
+        1537802769,
+        1078308394
+      ],
+      "max_gap": 56,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "九曲河": {
+      "ways": [
+        533172509,
+        1331560329
+      ],
+      "max_gap": 82,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "礼嘉": {
+      "ways": [
+        1320947976,
+        366387352
+      ],
+      "max_gap": 108,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "金山寺": {
+      "ways": [
+        736810563
+      ],
+      "max_gap": 6,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "蔡家": {
+      "ways": [
+        366387356
+      ],
+      "max_gap": 4,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "向家岗": {
+      "ways": [
+        1008783933
+      ],
+      "max_gap": 4,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "西南大学": {
+      "ways": [
+        588185398,
+        842765834
+      ],
+      "max_gap": 51,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "百乐园": {
+      "ways": [
+        1227506890,
+        733100630
+      ],
+      "max_gap": 112,
+      "building_limit": 17,
+      "allowance": 55
+    },
+    "桃花桥": {
+      "ways": [
+        733100641
+      ],
+      "max_gap": 2,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "土湾": {
+      "ways": [
+        413059639
+      ],
+      "max_gap": 46,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "溉澜溪": {
+      "ways": [
+        663955161
+      ],
+      "max_gap": 8,
+      "building_limit": 8,
+      "allowance": 55
+    },
+    "何家梁": {
+      "ways": [
+        306023587
+      ],
+      "max_gap": 5,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "石盘河": {
+      "ways": [
+        1082410967
+      ],
+      "max_gap": 4,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "宝圣湖": {
+      "ways": [
+        1530656811
+      ],
+      "max_gap": 72,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "春华大道": {
+      "ways": [
+        835676510
+      ],
+      "max_gap": 7,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "兰桂大道": {
+      "ways": [
+        413050839
+      ],
+      "max_gap": 4,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "丛岩寺": {
+      "ways": [
+        1097248910
+      ],
+      "max_gap": 9,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "花石沟": {
+      "ways": [
+        1027677277
+      ],
+      "max_gap": 55,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "鹿山": {
+      "ways": [
+        1538928662
+      ],
+      "max_gap": 3,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "渝北广场": {
+      "ways": [
+        529243084
+      ],
+      "max_gap": 81,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "环山公园": {
+      "ways": [
+        809960380
+      ],
+      "max_gap": 5,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "三亚湾": {
+      "ways": [
+        1116939278
+      ],
+      "max_gap": 26,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "民心佳园": {
+      "ways": [
+        671260959
+      ],
+      "max_gap": 4,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "万寿路": {
+      "ways": [
+        296970096,
+        708023007
+      ],
+      "max_gap": 48,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "兰花路": {
+      "ways": [
+        1536667433
+      ],
+      "max_gap": 6,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "礼学路": {
+      "ways": [
+        1010973744
+      ],
+      "max_gap": 5,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "欢乐谷": {
+      "ways": [
+        1162100944
+      ],
+      "max_gap": 61,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "重光立交": {
+      "ways": [
+        137933990
+      ],
+      "max_gap": 98,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "金福路": {
+      "ways": [
+        1138019181
+      ],
+      "max_gap": 54,
+      "building_limit": 5,
+      "allowance": 55
+    },
+    "果塘路": {
+      "ways": [
+        1019645665
+      ],
+      "max_gap": 97,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "西南政法大学": {
+      "ways": [
+        247011900,
+        509470981
+      ],
+      "max_gap": 53,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "双龙湖": {
+      "ways": [
+        147293113
+      ],
+      "max_gap": 2,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "天堡": {
+      "ways": [
+        628809663
+      ],
+      "max_gap": 52,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "龙港大道": {
+      "ways": [
+        628784192
+      ],
+      "max_gap": 10,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "福惠大道": {
+      "ways": [
+        1474460071
+      ],
+      "max_gap": 14,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "两江影视城": {
+      "ways": [
+        733193071,
+        1082216492
+      ],
+      "max_gap": 116,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "奥体中心": {
+      "ways": [
+        150600851
+      ],
+      "max_gap": 8,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "石坪桥": {
+      "ways": [
+        403147547,
+        413170458
+      ],
+      "max_gap": 81,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "滩子口": {
+      "ways": [
+        828161187,
+        817793698
+      ],
+      "max_gap": 70,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "电厂": {
+      "ways": [
+        834988726
+      ],
+      "max_gap": 50,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "李家沱大桥": {
+      "ways": [
+        1463398859,
+        1155217322
+      ],
+      "max_gap": 103,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "重庆理工大学": {
+      "ways": [
+        736372098
+      ],
+      "max_gap": 186,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "花溪工业园": {
+      "ways": [
+        1448436456
+      ],
+      "max_gap": 55,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "巴滨路湿地公园": {
+      "ways": [
+        1082007470,
+        1083078605
+      ],
+      "max_gap": 137,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "茄子溪": {
+      "ways": [
+        537394747
+      ],
+      "max_gap": 28,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "金鳌山": {
+      "ways": [
+        1082101227
+      ],
+      "max_gap": 74,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "跳磴南": {
+      "ways": [
+        1366984704
+      ],
+      "max_gap": 9,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "黄茅坪": {
+      "ways": [
+        438089170
+      ],
+      "max_gap": 78,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "国博中心": {
+      "ways": [
+        529231714
+      ],
+      "max_gap": 22,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "清溪河": {
+      "ways": [
+        1084593221
+      ],
+      "max_gap": 2,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "刘家院子": {
+      "ways": [
+        255900027
+      ],
+      "max_gap": 2,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "思源": {
+      "ways": [
+        837290698
+      ],
+      "max_gap": 8,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "复兴": {
+      "ways": [
+        733221444,
+        733221496
+      ],
+      "max_gap": 20,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "红岩坪": {
+      "ways": [
+        733221503
+      ],
+      "max_gap": 10,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "沙河坝": {
+      "ways": [
+        733221468
+      ],
+      "max_gap": 12,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "天星桥": {
+      "ways": [
+        1084999575
+      ],
+      "max_gap": 26,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "重庆大学": {
+      "ways": [
+        404075241
+      ],
+      "max_gap": 10,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "体育公园": {
+      "ways": [
+        833531937
+      ],
+      "max_gap": 8,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "动步公园": {
+      "ways": [
+        1014214682,
+        1014214683
+      ],
+      "max_gap": 35,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "洪湖东路": {
+      "ways": [
+        1013951960
+      ],
+      "max_gap": 12,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "上浩": {
+      "ways": [
+        810336056,
+        813304713
+      ],
+      "max_gap": 79,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "海棠溪": {
+      "ways": [
+        1550489965,
+        810327946
+      ],
+      "max_gap": 65,
+      "building_limit": 21,
+      "allowance": 55
+    },
+    "罗家坝": {
+      "ways": [
+        813610899
+      ],
+      "max_gap": 5,
+      "building_limit": 5,
+      "allowance": 55
+    },
+    "海峡路": {
+      "ways": [
+        832751105
+      ],
+      "max_gap": 31,
+      "building_limit": 23,
+      "allowance": 55
+    },
+    "上桥": {
+      "ways": [
+        148419893,
+        148420317
+      ],
+      "max_gap": 70,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "凤鸣山": {
+      "ways": [
+        1560245518
+      ],
+      "max_gap": 11,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "石林寺": {
+      "ways": [
+        91097920
+      ],
+      "max_gap": 27,
+      "building_limit": 11,
+      "allowance": 55
+    },
+    "九龙园": {
+      "ways": [
+        1280249023
+      ],
+      "max_gap": 32,
+      "building_limit": 23,
+      "allowance": 55
+    },
+    "双福": {
+      "ways": [
+        1590399993
+      ],
+      "max_gap": 9,
+      "building_limit": 9,
+      "allowance": 55
+    },
+    "享堂": {
+      "ways": [
+        147962113,
+        91763423
+      ],
+      "max_gap": 22,
+      "building_limit": 14,
+      "allowance": 55
+    },
+    "江津高铁": {
+      "ways": [
+        1558350366,
+        147960173
+      ],
+      "max_gap": 62,
+      "building_limit": 17,
+      "allowance": 55
+    },
+    "圣泉寺": {
+      "ways": [
+        1482209773
+      ],
+      "max_gap": 15,
+      "building_limit": 13,
+      "allowance": 55
+    },
+    "大路": {
+      "ways": [
+        1321823474
+      ],
+      "max_gap": 52,
+      "building_limit": 17,
+      "allowance": 55
+    },
+    "科创新城": {
+      "ways": [
+        1496740770,
+        777995381
+      ],
+      "max_gap": 117,
+      "building_limit": 54,
+      "allowance": 55
+    },
+    "铜梁龙城天街": {
+      "ways": [
+        1128629331
+      ],
+      "max_gap": 11,
+      "building_limit": 10,
+      "allowance": 55
+    },
+    "庆隆": {
+      "ways": [
+        1496740769
+      ],
+      "max_gap": 65,
+      "building_limit": 45,
+      "allowance": 55
+    },
+    "河边": {
+      "ways": [
+        1468593041
+      ],
+      "max_gap": 138,
+      "building_limit": 78,
+      "allowance": 65
+    },
+    "重庆东站": {
+      "ways": [
+        1564302205,
+        1339494632
+      ],
+      "max_gap": 210,
+      "building_limit": 166,
+      "allowance": 85
+    },
+    "花卉园": {
+      "ways": [
+        152097678
+      ],
+      "max_gap": 71,
+      "building_limit": 3,
+      "allowance": 55,
+      "origin_gcj": [
+        106.512935,
+        29.583226
+      ]
+    }
+  }
+}
