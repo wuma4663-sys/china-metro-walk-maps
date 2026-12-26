@@ -1,0 +1,113 @@
+{
+  "known_links": {},
+  "station_areas": {
+    "国际机场": {
+      "ways": [
+        37871973,
+        37426963
+      ],
+      "max_gap": 31,
+      "building_limit": 24,
+      "allowance": 55
+    },
+    "新兴街": {
+      "ways": [
+        434346912,
+        654721338
+      ],
+      "max_gap": 33,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "新疆大学": {
+      "ways": [
+        923015838
+      ],
+      "max_gap": 5,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "三屯碑": {
+      "ways": [
+        307290297
+      ],
+      "max_gap": 2,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "中桥": {
+      "ways": [
+        37369456
+      ],
+      "max_gap": 10,
+      "building_limit": 9,
+      "allowance": 55
+    },
+    "碾子沟": {
+      "ways": [
+        37522455
+      ],
+      "max_gap": 3,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "南梁坡": {
+      "ways": [
+        37521426,
+        37521427
+      ],
+      "max_gap": 54,
+      "building_limit": 54,
+      "allowance": 55
+    },
+    "农业大学": {
+      "ways": [
+        1417205011
+      ],
+      "max_gap": 2,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "马料地": {
+      "ways": [
+        37630052
+      ],
+      "max_gap": 5,
+      "building_limit": 4,
+      "allowance": 55
+    },
+    "平川路": {
+      "ways": [
+        37630054
+      ],
+      "max_gap": 2,
+      "building_limit": 3,
+      "allowance": 55
+    },
+    "九家湾": {
+      "ways": [
+        37630264
+      ],
+      "max_gap": 191,
+      "building_limit": 12,
+      "allowance": 55
+    },
+    "乌鲁木齐站": {
+      "ways": [
+        1007282976
+      ],
+      "max_gap": 105,
+      "building_limit": 35,
+      "allowance": 55
+    },
+    "华山街": {
+      "ways": [
+        311214148,
+        311219934
+      ],
+      "max_gap": 70,
+      "building_limit": 70,
+      "allowance": 55
+    }
+  }
+}
