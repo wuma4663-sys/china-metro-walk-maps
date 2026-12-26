@@ -1,0 +1,14 @@
+{
+  "塔坛": {
+    "source": "https://zh.wikipedia.org/wiki/%E5%A1%94%E5%9D%9B%E7%AB%99",
+    "approaches": {"": {"radius": 130, "ways": [1474009251, 851359379]}}
+  },
+  "南位": {
+    "source": "https://zh.wikipedia.org/wiki/%E5%8D%97%E4%BD%8D%E7%AB%99",
+    "approaches": {"": {"radius": 125, "ways": [1383712579, 1082436907]}}
+  },
+  "嘉华路": {
+    "source": "https://zh.wikipedia.org/wiki/%E5%98%89%E5%8D%8E%E8%B7%AF%E7%AB%99",
+    "approaches": {"": {"radius": 110, "ways": [1594296685, 575712344]}}
+  }
+}
